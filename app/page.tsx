@@ -1,3 +1,7 @@
+import Workspace from "./workspace";
+
+export const dynamic = "force-dynamic";
+
 export default function Page() {
-  return <main><h1>GradPath</h1><p>Your higher studies workspace.</p></main>;
+  return <Workspace initialDay={new Date().toISOString().slice(0, 10)} />;
 }
